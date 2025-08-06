@@ -26,6 +26,36 @@
           "options": {
             "tsConfig": "projects/bf-shared/tsconfig.spec.json"
           }
+        },
+        "storybook": {
+          "builder": "@storybook/angular:start-storybook",
+          "options": {
+            "configDir": "projects/bf-shared/.storybook",
+            "browserTarget": "bf-shared:build",
+            "compodoc": true,
+            "compodocArgs": [
+              "-e",
+              "json",
+              "-d",
+              "projects/bf-shared"
+            ],
+            "port": 6006
+          }
+        },
+        "build-storybook": {
+          "builder": "@storybook/angular:build-storybook",
+          "options": {
+            "configDir": "projects/bf-shared/.storybook",
+            "browserTarget": "bf-shared:build",
+            "compodoc": true,
+            "compodocArgs": [
+              "-e",
+              "json",
+              "-d",
+              "projects/bf-shared"
+            ],
+            "outputDir": "storybook-static"
+          }
         }
       }
     }
