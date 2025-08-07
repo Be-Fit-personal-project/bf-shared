@@ -2,7 +2,7 @@ import { Meta, StoryObj } from '@storybook/angular';
 import { BfShared } from './bf-shared';
 
 const meta: Meta<BfShared> = {
-  title: 'Example/Counter (No Zone)',
+  title: 'Test story',
   component: BfShared,
 };
 

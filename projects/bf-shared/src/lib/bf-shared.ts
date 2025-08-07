@@ -4,13 +4,7 @@ import { Component } from '@angular/core';
   selector: 'lib-bf-shared',
   imports: [],
   standalone: true,
-  template: `
-    <p>
-      bf-shared works!
-    </p>
-  `,
-  styles: ``
+  template: ` <p>bf-shared works!</p> `,
+  styles: ``,
 })
-export class BfShared {
-
-}
+export class BfShared {}
